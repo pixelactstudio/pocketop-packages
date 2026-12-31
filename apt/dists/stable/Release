@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Acquire-By-Hash: yes
+Date: Thu, 31 Dec 2026 20:18:23 +0000
+Label: Pocketop
+Origin: Pocketop
+Suite: stable
+MD5Sum:
+ 245f9b6bef73096e2052308b1fb2d27d             2145 main/binary-amd64/Packages
+ d6fe1c651829aa4995d3b17d3c0e418f              876 main/binary-amd64/Packages.gz
+ 1eec8082a6b3639272c30c0e06660293             2144 main/binary-arm64/Packages
+ cebe4a5de4c065b71b4833ff2da4e1e6              878 main/binary-arm64/Packages.gz
+SHA1:
+ 9bd80e5d277e205b4322d69d10d3badaa99e11f1             2145 main/binary-amd64/Packages
+ 06a2c2a57004e2985b1e447db840c3c68459348c              876 main/binary-amd64/Packages.gz
+ 32a5008d63969536a0ca000173e39b0147f7e486             2144 main/binary-arm64/Packages
+ 682ba606b371f0ba45027a668cacd3c4eea4e520              878 main/binary-arm64/Packages.gz
+SHA256:
+ 3fa5258a4a551bc30e4908cb9b6636ea9a01900bf0a3a24e4064cab06e6f20d5             2145 main/binary-amd64/Packages
+ 04117ca94b77d65e4412dbf05ccb3d5e65b996c6dd31865271849a06fe8f492b              876 main/binary-amd64/Packages.gz
+ 10a0aa35fa2189ec28241a767b46cfb7150dbe25f23dd42eb6dbbda1389a245e             2144 main/binary-arm64/Packages
+ c2d42a128ee25ab2c270ee6b5f2dec657cdb3bd128bafa2e9a105500e312a571              878 main/binary-arm64/Packages.gz
+SHA512:
+ 3a6d6611c44e78c75611e191be731d9eb438d4c922ae52386cdfee52bb8545887976a51d5c88da0534a34440f257596c490261b1c313ea5aa89af0f6ff43b902             2145 main/binary-amd64/Packages
+ 81c161f8772d0225a28efeb83fa13e23d15a2752bd2106b4ffcbecd33849e03a6ee51676c8a6896d513d02d4d905333b0aceb7fbbc3f12dcd8fffa1533fcdd04              876 main/binary-amd64/Packages.gz
+ 48cc84c0ee61072e667784b24c0887402fa87a57d59294e28b93e67718c983fa86be1aaece6928087ea606ec57cb28ac708a09537265101175e2255bdc6b3c7e             2144 main/binary-arm64/Packages
+ 5f8c7e44ca9d603e3bb229c2928c25c5625ffab4256f76ff85a13473262f080a5882cc001e767fdd216dd32ab5d20947d55332f9a77b53e81af27f1cac34b044              878 main/binary-arm64/Packages.gz

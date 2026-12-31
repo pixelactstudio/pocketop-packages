@@ -1,0 +1,54 @@
+Package: pocketop
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: utils
+Maintainer: Pocketop <https://github.com/pixelactstudio/pocketop/issues>
+Installed-Size: 10321
+Depends: libc6 (>= 2.34), passwd
+Recommends: systemd
+Filename: pool/pocketop_0.1.0_amd64.deb
+Size: 4980692
+MD5sum: f865a2656470ffd8e283c226480292d8
+SHA1: 412f82e1c1559a4ebd837d2a3988ecdd5b1bb35a
+SHA256: 0509859e5b7f527eb04f5fe14a6278e5e550b02be05832e49fa2fcbc5c52313a
+SHA512: cbea5781b9fedb25121abd7a1fa1c5eeba8ba4589b69a59a54dee105b9958e8ac8e54b5166081e62ebcc59f696cbd546c8d544a9649d590692b978c1bc15e442
+Homepage: https://github.com/pixelactstudio/pocketop
+Description: System monitor with history, alerts and a terminal interface
+
+Package: pocketop
+Architecture: amd64
+Version: 0.2.0
+Priority: optional
+Section: utils
+Maintainer: Pocketop <https://github.com/pixelactstudio/pocketop/issues>
+Installed-Size: 12946
+Depends: libc6 (>= 2.34), passwd
+Recommends: systemd
+Filename: pool/pocketop_0.2.0_amd64.deb
+Size: 6079738
+MD5sum: 69060bceb2e07896fbf0a290a5c8de87
+SHA1: 060e5fa54f242a9a7614582da1d792e77fa9e171
+SHA256: 43c4a7e51b17857c116051208ff2af2f1b61935b22083a4eadcf78725a85f3e9
+SHA512: f17e6c3a1b25995822fc53814daf45394f4890f0190110917d5384bd81d1e2b3d8c312969aa7cfd0e867b8fcde1197cf36c36cc36dc71eec10026fbdfa5d5894
+Homepage: https://github.com/pixelactstudio/pocketop
+Description: System monitor with history, alerts and a terminal interface
+
+Package: pocketop
+Architecture: amd64
+Version: 0.3.0
+Priority: optional
+Section: utils
+Maintainer: Pocketop <https://github.com/pixelactstudio/pocketop/issues>
+Installed-Size: 15666
+Depends: libc6 (>= 2.34), passwd
+Recommends: systemd
+Filename: pool/pocketop_0.3.0_amd64.deb
+Size: 7622866
+MD5sum: 1e323011e1978b80efb7c8de4bf1927f
+SHA1: 54242c34fed73bc5342dc94c5a3177baccf9e41a
+SHA256: d6c0d41e68609093ee921664df2ca5ad7b7ac40bfc5e5b98bad97035090d67d6
+SHA512: cc71aad016005ed7f2e5bc518feed28106de98dde6d413daf6dc400c0768df78dba4cc56b7b1ec489ead93bed1f974e3a9172e8df9113899969cc138f1966373
+Homepage: https://github.com/pixelactstudio/pocketop
+Description: System monitor with history, alerts and a terminal interface
+

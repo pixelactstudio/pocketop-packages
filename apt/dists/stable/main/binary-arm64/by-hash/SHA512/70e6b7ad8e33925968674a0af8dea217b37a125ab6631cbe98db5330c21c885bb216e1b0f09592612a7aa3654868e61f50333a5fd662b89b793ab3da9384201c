@@ -1,0 +1,18 @@
+Package: pocketop
+Architecture: arm64
+Version: 0.1.0
+Priority: optional
+Section: utils
+Maintainer: Pocketop <https://github.com/pixelactstudio/pocketop/issues>
+Installed-Size: 8867
+Depends: libc6 (>= 2.34), passwd
+Recommends: systemd
+Filename: pool/pocketop_0.1.0_arm64.deb
+Size: 4739340
+MD5sum: a9adf308541f9bc2b46ea29893f87904
+SHA1: be1eda6553c9286a66ffc1ec36c6c1c2f71eb9f8
+SHA256: 883ad7f5277691b6912e8f3743b887e8b079699a62ad86e6f8112514fdd92bc0
+SHA512: af6e52b1b62ffccedd7c3b7926d74943b76c31dc78c1898c17c1af7c289339ad518d11da7d62d98412f51e2075d8db70d1fdeba72bd30a23bc200f527550b510
+Homepage: https://github.com/pixelactstudio/pocketop
+Description: System monitor with history, alerts and a terminal interface
+

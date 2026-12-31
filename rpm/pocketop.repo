@@ -1,0 +1,7 @@
+[pocketop]
+name=Pocketop
+baseurl=https://pocketop.damnlabs.com/packages/rpm/$basearch
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://pocketop.damnlabs.com/packages/pocketop.asc
